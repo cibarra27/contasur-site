@@ -1,0 +1,43 @@
+
+:root{
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --accent:#0b67b2;
+  --accent-2:#2a9df4;
+  --text:#111827;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+.container{max-width:1060px;margin:0 auto;padding:22px}
+header.site{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:40px;height:40px}
+nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0}
+nav a{color:rgba(255,255,255,.92);text-decoration:none;font-weight:600;padding:8px 10px;border-radius:8px}
+nav a[aria-current="page"], nav a:hover{background:rgba(255,255,255,.14)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:center;margin-top:16px}
+.hero .card{background:#fff;border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,.08);padding:18px}
+h1{font-size:32px;margin:0 0 6px 0}
+h2{font-size:24px;margin:0 0 12px 0}
+h3{margin:10px 0 8px 0}
+p.lead{color:#eef6ff}
+.btn{display:inline-block;background:#fff;color:var(--accent);text-decoration:none;font-weight:700;padding:10px 14px;border-radius:10px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,.06);padding:16px}
+footer.site{margin-top:28px;padding:20px 0;color:var(--muted);font-size:14px;text-align:center}
+.badge{display:inline-block;background:#eaf4ff;color:var(--accent);padding:4px 8px;border-radius:999px;font-weight:700;font-size:12px}
+.section{margin-top:22px}
+.kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;background:#111827;color:#fff;padding:2px 6px;border-radius:6px;font-size:12px}
+ul.clean{padding-left:18px;margin:8px 0}
+blockquote{margin:0;padding:14px 16px;border-left:4px solid var(--accent);background:#eef6ff;border-radius:8px;color:#0b2740}
+input, textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #e5e7eb;background:#fff}
+label{display:block;margin:10px 0 6px 0;font-weight:600}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width: 860px){
+  .hero{grid-template-columns:1fr}
+  form .row{grid-template-columns:1fr}
+}
+small.disclaimer{color:var(--muted)}
